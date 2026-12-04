@@ -1,0 +1,9 @@
+Electronics Selection Procurement (Budget):
+
+Microcontrollers : Raspberry Pi Pico W (WiFi, no CAM)/ ESP32-S3 with OV3660 Camera both at 3K pkr
+IMU : GY-87 10DoF (MPU6050, HMC5883L and BMP180) Accelerometer, Gyroscope, Compass Magnetic Field Sensor 1.2Pkr
+930KV A2212 BLDC for 1.2kPKR, ESC 30A for it 1.2 PKR, for 4 BLDCs and ESCs, 9600Pkr
+W5500 Ethernet Module 900Pkr
+3S LiPo Battery 11.V 3200 Mah for 6.5 PKR, 4200Mah 9000Pkr
+
+Total 18K-25K Pkr for Electronics (Ethernet and Router for Tethering are not inlcuded , if we can borrow it)

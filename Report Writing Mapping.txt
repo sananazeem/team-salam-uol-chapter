@@ -1,0 +1,12 @@
+1 Literature Review of Designs
+2 Design Selection and Stability (Buoyancy, Centre of Gravity, Metacenteric Heights)
+3 Component Selection and Decision Matrix
+4 CAD Designing
+5 Controls Modelling (PID of BLDCs, Environement and Object Model)
+6 Strucutre and Fluid Interaction Modelling (FEA and CFD of CAD Model)
+7 Electronics Modelling (PWM and Battery Management)
+8 Signals and Video Transmission Study (Tethering and Signals Transfer)
+9 Manufacturing and Assembly
+10 Initial Testing
+11 Iterations of Improvemetn
+12 Further Testing

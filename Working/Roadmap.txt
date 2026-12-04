@@ -1,0 +1,8 @@
+1--> Cricuit schematic and Selection
+2--> Design Selection and Model
+3--> Design Watertight no compromise
+
+
+
+Electronic purchase and circuit buildup first
+with relevance to that, make design
